@@ -1,17 +1,17 @@
 ## Hi there 👋
-This is Shamir! I am a Data Engineering Lead at Bank of Montreal, Canada.
+This is Shamir! I am a Tech Lead at CPP Investments.
 
-🔭 I lead a data migration project at BMO where we are migrating an on-premm source system to AWS.
+🔭 At CPP, I build:
+  - Data engineering infratructure.
+  - Data governance pipelines.
+  - Web applications from ideation to deployment and user adoption, including site reliability and observability.
+    - I write plans, create solution designs, and review code.
+    - Agents do coding, testing, debugging, and deployment.
+  - Agentic workflows (harnesses and loops).
 
-🌱 Besides data engineering, I have worked as a Data Scientist. I am skilled in traditional machine learning and some deep learning.
+⚡I am doing an [AI](https://learn.utoronto.ca/programs-courses/certificates/artificial-intelligence) (AI Agents) and [Advanced AI](https://learn.utoronto.ca/programs-courses/certificates/advanced-artificial-intelligence) (Deep RL, Applied NLP) certification at University of Toronto.
 
-🌱 I have started leveraging AI agents at work to deliver projects at a greater pace.
-
-⚡ Besides my day job, I have worked in open source projects to create a data pipeline to train LLMs using RAG. I have also dipped my feet into some web development using React/Node.
-
-😄 I am currently learning backend development and some DevOps.
-
-📫 This GitHub profile showcases old research work and hobby projects.
+📫 This GitHub profile showcases old research work, hobby projects, and exercises for online courses that I have taken in the past.
 
 
 <!--  🔭 I have also done some **CI/CD**. Here's a demo of a simple [React Native app](https://play.google.com/store/apps/details?id=com.dg1223.gamchha) that I built for one of my clients. It can be [automatically deployed](https://github.com/dg1223/ci-cd-pipeline-play-store-deployment) to Play Store using CI/CD across development, staging and production environments.  -->
