@@ -2,7 +2,7 @@
 This is Shamir! I am a Tech Lead at CPP Investments.
 
 🔭 At CPP, I build:
-  - Data engineering infratructure.
+  - Data engineering infrastructure.
   - Data governance pipelines.
   - Web applications from ideation to deployment and user adoption, including site reliability and observability.
     - I write plans, create solution designs, and review code.
